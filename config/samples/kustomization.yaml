@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- cacerts_v1_nodecacerts.yaml
+#+kubebuilder:scaffold:manifestskustomizesamples

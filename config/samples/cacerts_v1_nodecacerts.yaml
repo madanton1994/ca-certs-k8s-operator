@@ -1,0 +1,12 @@
+apiVersion: cacerts.madanton7.ru/v1
+kind: NodeCaCerts
+metadata:
+  labels:
+    app.kubernetes.io/name: nodecacerts
+    app.kubernetes.io/instance: nodecacerts-sample
+    app.kubernetes.io/part-of: ca-certs-k8s-operator
+    app.kubernetes.io/managed-by: kustomize
+    app.kubernetes.io/created-by: ca-certs-k8s-operator
+  name: nodecacerts-sample
+spec:
+  # TODO(user): Add fields here

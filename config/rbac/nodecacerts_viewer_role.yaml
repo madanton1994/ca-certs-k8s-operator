@@ -1,0 +1,27 @@
+# permissions for end users to view nodecacerts.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  labels:
+    app.kubernetes.io/name: clusterrole
+    app.kubernetes.io/instance: nodecacerts-viewer-role
+    app.kubernetes.io/component: rbac
+    app.kubernetes.io/created-by: ca-certs-k8s-operator
+    app.kubernetes.io/part-of: ca-certs-k8s-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: nodecacerts-viewer-role
+rules:
+- apiGroups:
+  - cacerts.madanton7.ru
+  resources:
+  - nodecacerts
+  verbs:
+  - get
+  - list
+  - watch
+- apiGroups:
+  - cacerts.madanton7.ru
+  resources:
+  - nodecacerts/status
+  verbs:
+  - get
